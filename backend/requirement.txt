@@ -1,0 +1,9 @@
+numpy==2.3.5
+pandas==2.3.3
+vectorbt==0.26.2  
+yfinance==0.2.46
+ccxt==4.4.23      
+alpaca-py==0.33.0 
+matplotlib==3.9.2 
+pytest==8.3.3     
+polygon-api-client==1.13.9
